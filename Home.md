@@ -29,6 +29,11 @@ https://www.cuttingedge.it/blogs/steven/pivot/entry.php?id=91
 
 https://www.cuttingedge.it/blogs/steven/pivot/entry.php?id=92
 
+
+Injection: 
+
+https://simpleinjector.readthedocs.io/en/latest/advanced.html#generics
+
 ***
 
 Please install the  .Net core SDK if not exits and getting the below error:
