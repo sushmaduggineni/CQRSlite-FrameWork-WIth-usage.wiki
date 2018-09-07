@@ -2,10 +2,12 @@ Welcome to the CQRSlite-FrameWork-WIth-usage wiki!
 
 
 CQRS:
+
 To under stand the flow:
 https://www.exceptionnotfound.net/real-world-cqrs-es-with-asp-net-and-redis-part-4-creating-the-apis/
 
 Its Source:
+
 https://github.com/exceptionnotfound/DotNetCqrsDemo
 
 IMP : CQRS lite framework with sample using it: Latest features
@@ -16,10 +18,14 @@ Injection is done to default injection in MVC service provider.
 
 
 
-**Command implementation:**
+**Command implementation:
+***
+**
 https://www.cuttingedge.it/blogs/steven/pivot/entry.php?id=91
 
-**Query implementation:**
+**Query implementation:
+***
+**
 https://www.cuttingedge.it/blogs/steven/pivot/entry.php?id=92
 
 
